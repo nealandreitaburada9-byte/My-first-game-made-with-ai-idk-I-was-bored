@@ -1,0 +1,8 @@
+{
+  "name": "Remix Ironclad Dockyard",
+  "description": "Modular warship, submarine, patrol boat, and aircraft carrier builder with realistic naval physics, weapon customization, and a custom combat scenario simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
